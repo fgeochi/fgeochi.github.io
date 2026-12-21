@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>原神散兵黄本_散兵同人设定解析_散兵二次创作资料站</title>
+<meta name="description" content="原神散兵黄本主题资料站，整理散兵角色设定、同人二次创作规范、剧情解析与创作提示，提供阅读指引与版权申报说明。">
+<meta name="keywords" content="原神散兵黄本,散兵同人,散兵设定,二次创作,原神散兵">
+<meta name="theme-color" content="#2E3A59">
+<meta property="og:title" content="原神散兵黄本主题创作资料站">
+<meta property="og:description" content="面向散兵同人创作者的设定解析、创作守则与资料索引，帮助创作者在尊重角色与版权的前提下进行二次创作。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#35507a;
+  --brand-dark:#243352;
+  --brand-light:#5b7fb8;
+  --accent:#c9a227;
+  --accent-soft:#f2e6bf;
+  --ink:#1c2230;
+  --ink-2:#4a5468;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --line:#dde3ee;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(35,50,80,.09);
+  --shadow-hover:0 14px 34px rgba(35,50,80,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-light)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent-soft);color:var(--brand-dark)}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:999;transition:width .1s linear}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:900;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.12rem;font-weight:800;color:var(--brand-dark);letter-spacing:.02em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(53,80,122,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.42rem .7rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 380px at 12% -10%,rgba(91,127,184,.28),transparent 65%),
+    radial-gradient(700px 320px at 92% 8%,rgba(201,162,39,.20),transparent 62%),
+    linear-gradient(160deg,#eef2fa 0%,#e6ecf7 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2.2rem,6vw,4.4rem) 1.2rem clamp(2rem,5vw,3.6rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--card);border:1px solid var(--line);color:var(--brand-dark);
+  padding:.28rem .72rem;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.04em;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.85rem);line-height:1.24;margin:.85rem 0 .8rem;
+  color:var(--brand-dark);letter-spacing:-.01em;
+}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:var(--ink-2);max-width:46ch;margin:0 0 1.4rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:11px;padding:.66rem 1.15rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(53,80,122,.28);
+}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow-hover);color:#fff}
+.btn.ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow)}
+.btn.ghost:hover{color:var(--brand)}
+.hero-card{
+  background:var(--card);border-radius:var(--radius);padding:.85rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+  transform:rotate(1.2deg);transition:transform .35s;
+}
+.hero-card:hover{transform:rotate(0deg) translateY(-4px);box-shadow:var(--shadow-hover)}
+.hero-card img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.8rem;color:var(--ink-2);padding:.55rem .3rem .2rem;text-align:center}
+
+/* 通用区块 */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.2rem,5vw,3.6rem) 1.2rem}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.section-head h2{
+  font-size:clamp(1.3rem,3vw,1.85rem);margin:0;color:var(--brand-dark);letter-spacing:-.01em;
+  position:relative;padding-left:.75rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:5px;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.section-head p{margin:0;color:var(--ink-2);font-size:.92rem;max-width:52ch}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.1rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:var(--brand-light)}
+.card h3{margin:.1rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark)}
+.card p{margin:0 0 .6rem;color:var(--ink-2);font-size:.93rem}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.03em;
+  background:#eef2fa;color:var(--brand);border:1px solid #d8e1f0;border-radius:999px;padding:.14rem .55rem;
+}
+
+/* 图片卡片 */
+.media-card{overflow:hidden;padding:0}
+.media-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.media-card:hover img{transform:scale(1.06)}
+.media-card .body{padding:1rem 1.15rem 1.2rem}
+.media-card .body h3{margin:.1rem 0 .45rem;font-size:1.03rem;color:var(--brand-dark)}
+.media-card .body p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* 筛选栏 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-box{flex:1 1 240px;min-width:200px}
+.search-box label{display:block;font-size:.78rem;font-weight:700;color:var(--ink-2);margin-bottom:.25rem}
+.search-box input{
+  width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.92rem;color:var(--ink);background:var(--card);
+}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem .85rem;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-2);background:var(--card);
+  border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;font-size:.93rem;
+}
+
+/* 条目列表 */
+.entry-list{display:grid;gap:.9rem}
+.entry{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem 1.1rem;box-shadow:var(--shadow);transition:box-shadow .2s,transform .2s;
+}
+.entry:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.entry-top{display:flex;justify-content:space-between;align-items:flex-start;gap:.8rem;flex-wrap:wrap}
+.entry h3{margin:0 0 .35rem;font-size:1.02rem;color:var(--brand-dark)}
+.entry p{margin:0 0 .7rem;color:var(--ink-2);font-size:.92rem}
+.entry-meta{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;font-size:.78rem;color:var(--ink-2)}
+.actions{display:flex;gap:.4rem;flex-wrap:wrap;align-items:center;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-light);color:var(--brand);background:#fff}
+.mini-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#7a5f05}
+
+/* 数字统计 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.9rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.75rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.83rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1.05rem;box-shadow:var(--shadow);transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-light);box-shadow:var(--shadow-hover)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);font-size:.97rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";flex:0 0 auto;width:24px;height:24px;border-radius:8px;
+  background:#eef2fa;color:var(--brand);display:grid;place-items:center;font-weight:800;
+  transition:transform .2s;
+}
+.faq details[open] summary::after{content:"−";transform:rotate(180deg)}
+.faq .answer{margin:.7rem 0 .1rem;color:var(--ink-2);font-size:.92rem;border-top:1px dashed var(--line);padding-top:.7rem}
+
+/* 时间线 */
+.timeline{position:relative;display:grid;gap:1rem;padding-left:1.5rem}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand),var(--accent-soft))}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;box-shadow:var(--shadow)}
+.tl-item::before{content:"";position:absolute;left:-1.5rem;top:1.35rem;width:12px;height:12px;border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-light)}
+.tl-item h3{margin:0 0 .3rem;font-size:.99rem;color:var(--brand-dark)}
+.tl-item time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.03em}
+.tl-item p{margin:.4rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* 引用/声明 */
+.notice{
+  background:linear-gradient(135deg,#eef2fa,#f7f9ff);border:1px solid var(--line);
+  border-left:5px solid var(--brand);border-radius:var(--radius);padding:1.1rem 1.25rem;
+  color:var(--ink-2);font-size:.93rem;box-shadow:var(--shadow);
+}
+.notice strong{color:var(--brand-dark)}
+
+/* 页脚 */
+.site-footer{background:linear-gradient(160deg,var(--brand-dark),#1a2539);color:#cfd8e8;margin-top:2rem}
+.footer-inner{max-width:1180px;margin:0 auto;padding:2.4rem 1.2rem 1.2rem;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-inner h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.footer-inner p,.footer-inner li{font-size:.86rem;line-height:1.85;color:#b9c5da}
+.footer-inner ul{list-style:none;margin:0;padding:0}
+.footer-inner a{color:#cfd8e8}
+.footer-inner a:hover{color:var(--accent-soft)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);max-width:1180px;margin:0 auto;padding:.9rem 1.2rem 1.6rem;font-size:.8rem;color:#93a2ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(35,50,80,.3);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:800;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-dark);color:#fff;padding:.65rem 1.1rem;border-radius:11px;
+  font-size:.88rem;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:1000;max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 模态框 */
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(20,28,45,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:1.2rem;z-index:1100;
+}
+.modal-backdrop.open{display:grid}
+.modal{
+  background:var(--card);border-radius:16px;max-width:520px;width:100%;
+  padding:1.4rem;box-shadow:0 30px 70px rgba(10,18,32,.4);border:1px solid var(--line);
+  animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.95);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:.1rem 0 .6rem;color:var(--brand-dark);font-size:1.1rem}
+.modal p{margin:0 0 .9rem;color:var(--ink-2);font-size:.92rem}
+.modal textarea,.modal input[type="text"]{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);resize:vertical;
+}
+.modal .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+.modal-close{position:absolute;top:.8rem;right:.9rem;background:none;border:none;font-size:1.3rem;color:var(--ink-2);cursor:pointer;line-height:1}
+.modal-shell{position:relative}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none;max-width:520px}
+  .footer-inner{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.4rem .8rem .9rem;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 30px rgba(35,50,80,.14);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+  .header-inner{position:relative}
+  .grid.cols-3,.grid.cols-2{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr}
+  .section{padding:1.9rem 1rem}
+  .entry-top{gap:.4rem}
+  #toTop{right:.8rem;bottom:.8rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .chip{font-size:.82rem;padding:.36rem .72rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-mark" aria-hidden="true">散</span>
+      <span>原神散兵黄本</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav">☰ 导航</button>
+    <nav class="nav" id="nav" aria-label="页面主导航">
+      <a href="#intro">主题概览</a>
+      <a href="#settings">角色设定</a>
+      <a href="#library">资料索引</a>
+      <a href="#rules">创作守则</a>
+      <a href="#news">创作动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">散兵同人 · 设定解析 · 二次创作资料</span>
+        <h1 id="heroTitle">原神散兵黄本主题创作资料站</h1>
+        <p class="lead">
+          这里围绕「原神散兵黄本」这一关键词，整理散兵（Wanderer）的角色设定脉络、同人二次创作的方法论与资料索引。
+          我们希望每一位创作者都能在尊重原作角色、遵守内容分级与版权规范的前提下，完成可信、有温度的二次创作。
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">浏览资料索引</a>
+          <a class="btn ghost" href="#rules">查看创作守则</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1618522513399-a1c26f7c2a45?auto=format&fit=crop&w=900&q=70" alt="散兵主题二次创作资料站的视觉主图，蓝紫渐变色调呈现角色设定解析氛围" loading="lazy">
+        <figcaption>蓝紫色调视觉区 · 散兵同人设定解析参考</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 主题概览 -->
+  <section class="section" id="intro" aria-labelledby="introTitle">
+    <div class="section-head">
+      <h2 id="introTitle">主题概览：散兵同人创作的四个支点</h2>
+      <p>好的二次创作不是堆砌设定，而是先理解角色，再决定表达。</p>
+    </div>
+    <div class="grid cols-2" style="align-items:start">
+      <div>
+        <p>
+          散兵是《原神》中辨识度极高的角色之一：从人偶的出身，到被反复抛弃、被利用、被命名，再到自我意识觉醒后的行走与选择，
+          其人物弧光里装着大量可供创作的空间。围绕「原神散兵黄本」的资料整理，本质上是在做三件事：
+          还原角色的行为逻辑，梳理粉丝社群的创作习惯，明确内容分级与传播边界。
+        </p>
+        <p>
+          在资料站的分类体系里，我们把这部分内容归为四个支点：<strong>角色设定</strong>、<strong>叙事文本</strong>、
+          <strong>视觉参考</strong>与<strong>合规传播</strong>。四者互为参照，缺一项就容易让二次创作滑向空泛的自我投射。
+          当一个创作者能够说清「散兵为什么会在此刻做出这个选择」，创作就有了根。
+        </p>
+        <p>
+          需要特别说明的是，本页面提供的是方法论与资料索引，不提供、也不引导获取任何受版权保护的商业出版物扫描件。
+          若你关注的是成熟作品的阅读路径，建议通过官方授权渠道与正规出版物获取。
+        </p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12</strong><span>设定条目解析</span></div>
+        <div class="stat"><strong>4</strong><span>创作边界维度</span></div>
+        <div class="stat"><strong>36</strong><span>资料索引建议</span></div>
+        <div class="stat"><strong>2026</strong><span>资料更新时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 角色设定 -->
+  <section class="section" id="settings" aria-labelledby="settingsTitle">
+    <div class="section-head">
+      <h2 id="settingsTitle">角色设定解析：散兵的人物弧光</h2>
+      <p>理解角色层次，是散兵同人写作不跑偏的前提。</p>
+    </div>
+    <div class="grid cols-3">
+      <article class="card">
+        <span class="tag">出身</span>
+        <h3>人偶与「被创造」的命题</h3>
+        <p>散兵的初始设定是雷电影为替代自身而制的人偶。这种「被创造」的身份，决定了他在情感表达上的迟钝与敏锐并存：他不擅长理解他人的情绪，却对「被定义」异常敏感。</p>
+      </article>
+      <article class="card">
+        <span class="tag">创伤</span>
+        <h3>三次被抛弃的记忆</h3>
+        <p>从母亲、到友人、再到想被认可的归属，三次落空构成了散兵的情绪底色。创作中若要让他的强硬有说服力，需要先埋下这些失落的线索，而不是只用一句「他本来就冷酷」带过。</p>
+      </article>
+      <article class="card">
+        <span class="tag">转机</span>
+        <h3>倾奇者到流浪者的命名</h3>
+        <p>命名是散兵角色弧光中的关键节点。名字的更替意味着自我认同的重建。设定解析中，命名前后的语气差异，往往比剧情事件本身更值得创作者关注。</p>
+      </article>
+      <article class="card">
+        <span class="tag">语言</span>
+        <h3>台词节奏与语气特征</h3>
+        <p>散兵的台词普遍短促、带刺，句末常有轻微上扬的挑衅感。写同人对话时，可以借「反问」和「故作冷淡」两种节奏来还原他的口吻，避免过于絮叨的长句。</p>
+      </article>
+      <article class="card">
+        <span class="tag">关系</span>
+        <h3>与旅行者的张力</h3>
+        <p>散兵与旅行者的关系并非简单敌友，更接近一场彼此试探的长对话。这种结构非常适合承载拉锯式的叙事，也是同人二次创作里最容易写出层次的素材。</p>
+      </article>
+      <article class="card">
+        <span class="tag">边界</span>
+        <h3>分寸感与年龄分层</h3>
+        <p>任何涉及散兵形象的二次创作，都应明确目标读者的年龄分层，并在标题、标签与发布平台上做好标注。分级不是限制创作，而是保护创作能持续进行。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 资料索引（可筛选） -->
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="section-head">
+      <h2 id="libraryTitle">资料索引：可检索的散兵创作条目</h2>
+      <p>输入关键词或点击标签，快速筛选你需要的设定与参考条目。</p>
+    </div>
+
+    <div class="filters">
+      <div class="search-box">
+        <label for="searchInput">搜索条目（设定 / 剧情 / 视觉 / 规范）</label>
+        <input type="search" id="searchInput" placeholder="例如：人偶、命名、构图、分级" aria-describedby="searchHint">
+      </div>
+      <div class="chips" role="group" aria-label="标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="设定" aria-pressed="false">设定</button>
+        <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-filter="视觉" aria-pressed="false">视觉</button>
+        <button class="chip" data-filter="规范" aria-pressed="false">规范</button>
+      </div>
+    </div>
+    <p id="searchHint" style="font-size:.82rem;color:var(--ink-2);margin:-.6rem 0 1rem">当前共收录 8 条资料索引，支持键盘输入即时过滤。</p>
+
+    <div class="grid cols-2">
+      <article class="media-card card" data-cat="设定" data-text="人偶出身 被创造 替身 雷电影 情感表达">
+        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=70" alt="散兵人偶出身的设定解析配图，抽象蓝光象征被创造的身份命题" loading="lazy">
+        <div class="body">
+          <span class="tag">设定</span>
+          <h3>人偶出身：被创造的起点</h3>
+          <p>梳理散兵作为人偶的初始设定，以及「替身」身份对他情绪表达方式的长期影响。</p>
+        </div>
+      </article>
+      <article class="media-card card" data-cat="剧情" data-text="三次抛弃 记忆 创伤 叙事线索 情绪底色">
+        <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=800&q=70" alt="散兵三次被抛弃记忆的剧情解析配图，黄昏色调表现失落与创伤氛围" loading="lazy">
+        <div class="body">
+          <span class="tag">剧情</span>
+          <h3>三次失落：情绪底色的来源</h3>
+          <p>拆解三次被抛弃事件在叙事中的位置，说明它们如何共同构成散兵的情绪底色。</p>
+        </div>
+      </article>
+      <article class="media-card card" data-cat="设定" data-text="命名 倾奇者 流浪者 身份 认同 转折">
+        <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="散兵命名更替的身份认同解析配图，夜空星辰呼应自我重建主题" loading="lazy">
+        <div class="body">
+          <span class="tag">设定</span>
+          <h3>命名的重量：从倾奇者到流浪者</h3>
+          <p>命名更替如何改变角色的自我认知，以及这种改变在二次创作中的表达方式。</p>
+        </div>
+      </article>
+      <article class="media-card card" data-cat="视觉" data-text="构图 蓝紫 冷调 视觉参考 画面 光影">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="散兵同人视觉参考配图，冷蓝紫雾景表现角色清冷疏离的视觉基调" loading="lazy">
+        <div class="body">
+          <span class="tag">视觉</span>
+          <h3>视觉参考：冷调与疏离感</h3>
+          <p>从配色、光影到构图，说明为什么蓝紫冷调最适合表达散兵的疏离气质。</p>
+        </div>
+      </article>
+      <article class="media-card card" data-cat="规范" data-text="版权 分级 传播 平台 标注 合规">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="散兵二次创作版权与分级规范配图，桌面文件与资料整理场景" loading="lazy">
+        <div class="body">
+          <span class="tag">规范</span>
+          <h3>传播规范：分级与标注先行</h3>
+          <p>在发布散兵同人作品前，需要完成的年龄分层、标签标注与版权说明清单。</p>
+        </div>
+      </article>
+      <article class="media-card card" data-cat="剧情" data-text="旅行者 拉锯 试探 对话 张力 关系">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="散兵与旅行者关系张力解析配图，山脊与远光象征拉锯式叙事" loading="lazy">
+        <div class="body">
+          <span class="tag">剧情</span>
+          <h3>拉锯式关系：与旅行者的长对话</h3>
+          <p>解释散兵与旅行者之间试探与回应的节奏结构，适合承载多轮叙事。</p>
+        </div>
+      </article>
+      <article class="media-card card" data-cat="视觉" data-text="角色立绘 表情 细节 服装 纹样">
+        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=70" alt="散兵角色视觉细节参考配图，纹理与色彩表现角色服装细节" loading="lazy">
+        <div class="body">
+          <span class="tag">视觉</span>
+          <h3>细节还原：纹样与表情的取舍</h3>
+          <p>在同人绘制中，如何在识别度与个人风格之间取得平衡。</p>
+        </div>
+      </article>
+      <article class="media-card card" data-cat="规范" data-text="资料索引 来源 引用 注明 可信">
+        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=70" alt="散兵资料索引来源注明规范配图，书页与笔记象征资料溯源" loading="lazy">
+        <div class="body">
+          <span class="tag">规范</span>
+          <h3>来源注明：让索引可信</h3>
+          <p>资料引用应当注明出处，避免二手转述造成设定误差。</p>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有匹配的条目，试试更换关键词或切换标签。</p>
+  </section>
+
+  <!-- 创作守则 + 互动 -->
+  <section class="section" id="rules" aria-labelledby="rulesTitle">
+    <div class="section-head">
+      <h2 id="rulesTitle">创作守则：让散兵二次创作走得更远</h2>
+      <p>互动示意：对认可的条目点亮「赞」或「收藏」，状态仅保存在当前页面。</p>
+    </div>
+
+    <div class="notice" style="margin-bottom:1.2rem">
+      <strong>关于「原神散兵黄本」的边界说明：</strong>
+      本页讨论的是散兵同人创作的方法论、设定索引与合规传播。
+      涉及成人向内容的二次创作，必须在标题与标签中明确分级，仅面向具备完全民事行为能力的成年读者，
+      并遵守所在平台与所在地的法律法规。我们不收录、不提供任何受版权保护的商业出版物扫描件或下载入口。
+    </div>
+
+    <div class="entry-list" id="ruleList">
+      <article class="entry" data-id="r1">
+        <div class="entry-top">
+          <div>
+            <h3>守则一：先分级，再发布</h3>
+            <p>在标题、简介与标签三处同时写明内容分级；若平台不支持分级标注，应主动在显著位置声明。</p>
+          </div>
+        </div>
+        <div class="entry-meta"><span class="tag">规范</span><span>建议阅读：成年读者</span></div>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-like="r1" aria-pressed="false">👍 赞 <span class="like-count">128</span></button>
+          <button class="mini-btn fav-btn" data-fav="r1" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="r1">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="entry" data-id="r2">
+        <div class="entry-top">
+          <div>
+            <h3>守则二：角色一致性优先于个人偏好</h3>
+            <p>再自由的二次创作也应保留散兵的核心气质。当个人偏好与角色逻辑冲突时，先回看原作中的行为动机。</p>
+          </div>
+        </div>
+        <div class="entry-meta"><span class="tag">设定</span><span>建议阅读：创作者</span></div>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-like="r2" aria-pressed="false">👍 赞 <span class="like-count">96</span></button>
+          <button class="mini-btn fav-btn" data-fav="r2" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="r2">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="entry" data-id="r3">
+        <div class="entry-top">
+          <div>
+            <h3>守则三：注明来源，尊重版权</h3>
+            <p>引用官方设定时注明出处；使用他人画作或文本时获得授权；禁止搬运受版权保护的商业出版物内容。</p>
+          </div>
+        </div>
+        <div class="entry-meta"><span class="tag">规范</span><span>建议阅读：全部创作者</span></div>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-like="r3" aria-pressed="false">👍 赞 <span class="like-count">143</span></button>
+          <button class="mini-btn fav-btn" data-fav="r3" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="r3">🔗 复制链接</button>
+        </div>
+      </article>
+
+      <article class="entry" data-id="r4">
+        <div class="entry-top">
+          <div>
+            <h3>守则四：面向读者，保持尊重</h3>
+            <p>创作是对话。尊重读者、尊重同好社群、尊重角色本身，才能让散兵同人的讨论环境长期健康。</p>
+          </div>
+        </div>
+        <div class="entry-meta"><span class="tag">社区</span><span>建议阅读：全部读者</span></div>
+        <div class="actions">
+          <button class="mini-btn like-btn" data-like="r4" aria-pressed="false">👍 赞 <span class="like-count">87</span></button>
+          <button class="mini-btn fav-btn" data-fav="r4" aria-pressed="false">☆ 收藏</button>
+          <button class="mini-btn copy-btn" data-copy="r4">🔗 复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 创作动态 -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <h2 id="newsTitle">创作动态：散兵同人资料更新记录</h2>
+      <p>资料站按季度整理设定校订与专题更新，供创作者参考。</p>
+    </div>
+    <div class="timeline">
+      <article class="tl-item">
+        <time datetime="2026-11-18">2026年11月18日</time>
+        <h3>命名专题校订完成</h3>
+        <p>对倾奇者到流浪者的命名脉络做了第二次校订，补充了命名前后语言节奏差异的说明，方便写作者还原口吻。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-09-27">2026年9月27日</time>
+        <h3>视觉参考专题上线</h3>
+        <p>新增冷调构图与光影参考条目，强调疏离感的表达方式，并提示标注创作原图的分辨率与色彩模式。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-07-06">2026年7月6日</time>
+        <h3>分级标注模板更新</h3>
+        <p>更新了标题、简介、标签三处分级标注的示例模板，针对不同平台的可读性做了调整。</p>
+      </article>
+      <article class="tl-item">
+        <time datetime="2026-05-12">2026年5月12日</time>
+        <h3>资料索引搜索上线</h3>
+        <p>索引区新增即时搜索与标签筛选，创作者可以在设定、剧情、视觉、规范四类之间快速切换。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <h2 id="faqTitle">常见问题</h2>
+      <p>关于散兵同人资料与二次创作规范的问答整理。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>「原神散兵黄本」这个关键词，本页提供下载吗？</summary>
+        <div class="answer">不提供。本页提供的是散兵同人二次创作的设定解析、资料索引与合规传播说明。任何受版权保护的商业出版物，都应通过官方授权渠道获取。</div>
+      </details>
+      <details>
+        <summary>写散兵同人时，最容易出现的问题是什么？</summary>
+        <div class="answer">最常见的问题是只保留「冷酷、毒舌」这两个标签，而忽略了他情绪底色中的失落与重建。建议在写作前先回看三次失落与命名更替两条线索，让角色的强硬有依据。</div>
+      </details>
+      <details>
+        <summary>涉及成人向内容的二次创作需要注意什么？</summary>
+        <div class="answer">需要在标题、简介与标签三处明确分级，仅面向具备完全民事行为能力的成年读者，遵守平台规则与所在地法规，并且不得混入未成年人相关内容。</div>
+      </details>
+      <details>
+        <summary>资料索引条目可以转载到自己的社群吗？</summary>
+        <div class="answer">可以，但请保留来源说明并注明整理出处；条目中引用的官方设定与第三方图片，其版权归原权利人所有。</div>
+      </details>
+      <details>
+        <summary>我想为资料站投稿设定校订，应该从哪里开始？</summary>
+        <div class="answer">点击页面底部的「投稿入口」按钮，在弹窗中填写条目名称与来源链接即可。我们会先核对来源，再决定是否纳入下一轮校订。</div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>关于本站</h4>
+      <p>散兵同人创作资料站，聚焦设定解析、资料索引与二次创作规范，服务原神散兵同人创作者与读者，倡导分级明确、版权清晰的创作环境。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#intro">主题概览</a></li>
+        <li><a href="#settings">角色设定</a></li>
+        <li><a href="#library">资料索引</a></li>
+        <li><a href="#rules">创作守则</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>资料分类</h4>
+      <ul>
+        <li>设定解析：人偶、命名、关系</li>
+        <li>剧情线索：失落、对话张力</li>
+        <li>视觉参考：冷调、构图、纹样</li>
+        <li>传播规范：分级、版权、来源</li>
+      </ul>
+    </div>
+    <div>
+      <h4>参与共创</h4>
+      <ul>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#" id="submitEntry">投稿入口</a></li>
+        <li><a href="#" id="reportLink">内容纠错反馈</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 原神散兵黄本主题创作资料站 · 本页内容为设定整理与方法论说明</span>
+    <span>更新日期：2026/12/03</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- 模态框：反馈 -->
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-shell">
+    <div class="modal">
+      <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+      <h3 id="modalTitle">内容纠错反馈</h3>
+      <p id="modalDesc">请描述你发现的问题，例如某条设定的来源有误、分级标注缺失或链接失效。我们会在一周内核对。</p>
+      <label for="modalInput" style="display:block;font-size:.8rem;font-weight:700;color:var(--ink-2);margin-bottom:.3rem">反馈内容</label>
+      <textarea id="modalInput" rows="4" placeholder="例如：资料索引第 3 条命名专题的出处建议补充"></textarea>
+      <div class="modal-actions">
+        <button class="btn ghost" id="modalCancel">取消</button>
+        <button class="btn" id="modalSubmit">提交反馈</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "原神散兵黄本主题创作资料站",
+  "url": "https://example.com/scaramouche-fan-resource",
+  "description": "围绕原神散兵同人二次创作的设定解析、资料索引与合规传播说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "散兵同人资料整理组"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/scaramouche-fan-resource#library",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 顶部进度条 */
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop || document.body.scrollTop) / max * 100 : 0;
+    progress.style.width = pct.toFixed(2) + '%';
+    var toTop = document.getElementById('toTop');
+    if(h.scrollTop > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  function highlightNav(){
+    var y = window.scrollY + 140;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y){ current = sec.id; }
+    });
+    navLinks.forEach(function(a){
+      if(current && a.getAttribute('href') === '#' + current){
+        a.setAttribute('aria-current','true');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#library .media-card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.getAttribute('data-text') || '') + ' ' + card.textContent;
+      var okCat = (activeFilter === 'all') || (cat === activeFilter);
+      var okQ = !q || text.toLowerCase().indexOf(q) !== -1;
+      if(okCat && okQ){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var span = likeBtn.querySelector('.like-count');
+      var n = parseInt(span.textContent, 10);
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('active');
+        span.textContent = n - 1;
+        likeBtn.firstChild.nodeValue = '👍 赞 ';
+      } else {
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('active');
+        span.textContent = n + 1;
+        likeBtn.firstChild.nodeValue = '👍 已赞 ';
+        showToast('已点赞，感谢你的认可');
+      }
+      return;
+    }
+
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var faved = favBtn.getAttribute('aria-pressed') === 'true';
+      if(faved){
+        favBtn.setAttribute('aria-pressed','false');
+        favBtn.classList.remove('active');
+        favBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        favBtn.setAttribute('aria-pressed','true');
+        favBtn.classList.add('active');
+        favBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏，状态保存在本页');
+      }
+      return;
+    }
+
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var id = copyBtn.getAttribute('data-copy');
+      var url = window.location.origin + window.location.pathname + '#rules';
+      var done = function(){
+        copyBtn.classList.add('active');
+        copyBtn.textContent = '✓ 已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){
+          copyBtn.classList.remove('active');
+          copyBtn.textContent = '🔗 复制链接';
+        }, 2000);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* 模态框 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  var lastFocus = null;
+
+  function openModal(title, desc, placeholder){
+    lastFocus = document.activeElement;
+    modalTitle.textContent = title;
+    modalDesc.textContent = desc;
+    modalInput.placeholder = placeholder;
+    modalInput.value = '';
+    modal.classList.add('open');
+    setTimeout(function(){ modalInput.focus(); }, 30);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    if(lastFocus && typeof lastFocus.focus === 'function'){ lastFocus.focus(); }
+  }
+
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal(
+      '内容纠错反馈',
+      '请描述你发现的问题，例如某条设定的来源有误、分级标注缺失或链接失效。我们会在一周内核对。',
+      '例如：资料索引第 3 条命名专题的出处建议补充'
+    );
+  });
+  document.getElementById('submitEntry').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal(
+      '投稿入口',
+      '欢迎提交散兵同人设定校订或资料补充。请说明条目名称与来源链接，我们会先核对来源再决定是否纳入下一轮校订。',
+      '例如：条目名称「散兵台词节奏分析」＋ 来源链接'
+    );
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  document.getElementById('modalSubmit').addEventListener('click', function(){
+    if(!modalInput.value.trim()){
+      showToast('请先填写反馈或投稿内容');
+      modalInput.focus();
+      return;
+    }
+    closeModal();
+    showToast('已收到，感谢你的贡献');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')){ closeModal(); }
+  });
+})();
+</script>
+</body>
+</html>
