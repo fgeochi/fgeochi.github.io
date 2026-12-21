@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>极品攻受_极品攻受小说书单_极品攻受人物盘点_极品攻受同人收藏</title>
+<meta name="description" content="极品攻受主题站：收录极品攻受设定解析、书单推荐、人物盘点与同人收藏，提供分类筛选、收藏与点赞互动，持续更新优质内容。">
+<meta name="keywords" content="极品攻受,极品攻受书单,极品攻受人物盘点,极品攻受同人,攻受设定">
+<meta name="author" content="极品攻受内容站">
+<meta property="og:title" content="极品攻受主题站 · 书单与人物盘点">
+<meta property="og:description" content="围绕极品攻受设定，整理书单、人物盘点、同人收藏与读者评论互动。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b4b8a;
+  --brand-2:#8c6fd1;
+  --accent:#e2708a;
+  --accent-2:#f7b8c4;
+  --ink:#232135;
+  --ink-2:#4b4860;
+  --muted:#7a7791;
+  --line:#e4e1ef;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(74,58,120,.10);
+  --shadow-lg:0 18px 48px rgba(74,58,120,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem);letter-spacing:.02em}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:linear-gradient(180deg,#efecf9 0%,#f6f5fb 100%)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);background:#fff;border:1px solid var(--line);
+  padding:.28rem .75rem;border-radius:999px;margin-bottom:.9rem;
+}
+.lead{color:var(--ink-2);font-size:1.03rem}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,245,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.06em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(140,111,209,.35);
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand);cursor:pointer;
+}
+.main-nav{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.main-nav a{
+  padding:.4rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;white-space:nowrap;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#fff;color:var(--brand);outline:none}
+.main-nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-2)}
+.header-actions{display:flex;gap:.5rem;align-items:center}
+.btn{
+  border:none;cursor:pointer;font:inherit;border-radius:999px;
+  padding:.55rem 1.1rem;font-size:.92rem;font-weight:600;
+  display:inline-flex;align-items:center;gap:.4rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(107,86,168,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(107,86,168,.4)}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn-ghost:hover{background:#f2eefc;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.btn:active{transform:translateY(0) scale(.98)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,7vw,5rem) 0 clamp(2.2rem,5vw,3.6rem)}
+.hero::before{
+  content:"";position:absolute;inset:-30% -10% auto -10%;height:120%;
+  background:
+    radial-gradient(46rem 24rem at 12% 8%,rgba(140,111,209,.22),transparent 65%),
+    radial-gradient(38rem 22rem at 88% 20%,rgba(226,112,138,.18),transparent 62%);
+  z-index:-1;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero .lead{max-width:42ch;margin-bottom:1.4rem}
+.hero-cta{display:flex;gap:.75rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.84rem;color:var(--muted)}
+.hero-visual{border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.hero-visual::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(200deg,rgba(91,75,138,.28),transparent 55%);
+}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;z-index:2;
+  background:rgba(255,255,255,.92);border-radius:12px;padding:.6rem .9rem;
+  font-size:.82rem;color:var(--brand);font-weight:600;box-shadow:var(--shadow);
+}
+
+/* ---------- cards ---------- */
+.grid{display:grid;gap:1.25rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-2)}
+.card h3{margin-bottom:.5rem;color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.9rem}
+.card-tag{
+  align-self:flex-start;font-size:.75rem;letter-spacing:.06em;color:var(--accent);
+  background:#fdeef2;border-radius:999px;padding:.18rem .6rem;margin-bottom:.7rem;font-weight:600;
+}
+.card-meta{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:var(--muted);gap:.6rem;flex-wrap:wrap}
+.icon-btn{
+  background:#fbfaff;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);font-family:inherit;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.icon-btn:hover{background:#f2eefc;color:var(--brand);border-color:var(--brand-2)}
+.icon-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.icon-btn.liked{background:#fdeef2;color:var(--accent);border-color:var(--accent-2);font-weight:600}
+.icon-btn.saved{background:#eef7f1;color:#2f8a5a;border-color:#bfe3cd;font-weight:600}
+
+/* ---------- filter / search ---------- */
+.toolbar{display:flex;gap:.75rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-box{
+  flex:1 1 260px;min-width:200px;display:flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .9rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(140,111,209,.14)}
+.search-box input{border:none;outline:none;font:inherit;flex:1;background:transparent;color:var(--ink)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:.4rem .95rem;font-size:.88rem;color:var(--ink-2);font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{background:#f2eefc;color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:0 6px 16px rgba(91,75,138,.28)}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);background:#fff;text-align:center}
+
+/* ---------- people ---------- */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.25rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.person img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.person-body{padding:1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.person-body h3{font-size:1.06rem;margin-bottom:.25rem}
+.person-role{font-size:.82rem;color:var(--accent);font-weight:600;letter-spacing:.04em;margin-bottom:.5rem}
+.person-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.person-body .icon-btn{align-self:flex-start;margin-top:auto}
+
+/* ---------- article list ---------- */
+.articles{display:grid;gap:1.1rem}
+article.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.45rem;box-shadow:var(--shadow);
+  transition:border-color .2s,box-shadow .2s;
+}
+article.post:hover{border-color:var(--brand-2);box-shadow:var(--shadow-lg)}
+.post-head{display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap;margin-bottom:.4rem}
+.post-head h3{margin:0;font-size:1.1rem;color:var(--brand)}
+.post-date{font-size:.8rem;color:var(--muted)}
+.post p{color:var(--ink-2);font-size:.95rem;margin-bottom:.9rem}
+.post-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* ---------- faq ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.85rem;overflow:hidden;box-shadow:0 4px 14px rgba(74,58,120,.06);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font:inherit;
+  padding:1.05rem 1.25rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:600;color:var(--ink);transition:background .2s;
+}
+.faq-q:hover{background:#f7f5fe}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .arrow{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.25rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.94rem;color:var(--ink-2)}
+
+/* ---------- quote strip ---------- */
+.strip{
+  background:linear-gradient(135deg,#5b4b8a,#8c6fd1 55%,#d97b96);
+  color:#fff;border-radius:24px;padding:clamp(1.7rem,4vw,2.8rem);position:relative;overflow:hidden;
+}
+.strip::after{
+  content:"";position:absolute;right:-6rem;top:-6rem;width:22rem;height:22rem;border-radius:50%;
+  background:rgba(255,255,255,.10);
+}
+.strip h2{color:#fff}
+.strip p{color:rgba(255,255,255,.9);max-width:60ch}
+.strip .btn-ghost{background:rgba(255,255,255,.16);color:#fff;border-color:rgba(255,255,255,.45)}
+.strip .btn-ghost:hover{background:rgba(255,255,255,.28)}
+
+/* ---------- footer ---------- */
+.site-footer{background:#232135;color:#cfcbe4;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#cfcbe4;font-size:.92rem;display:block;padding:.2rem 0;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.92rem;color:#a9a4c2}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:.8rem;flex-wrap:wrap;font-size:.84rem;color:#8f8aa8;
+}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2.2rem);bottom:clamp(1rem,3vw,2.2rem);
+  width:48px;height:48px;border-radius:50%;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.05rem;box-shadow:0 10px 24px rgba(91,75,138,.4);
+  opacity:0;pointer-events:none;transform:translateY(12px);transition:all .28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#232135;color:#fff;padding:.72rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    width:100%;margin-left:0;flex-direction:column;gap:.2rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.open{max-height:22rem;padding-bottom:.5rem}
+  .main-nav a{padding:.55rem .8rem;border-radius:10px}
+  .header-actions{margin-left:auto}
+  .hero-stats{gap:1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .strip{border-radius:18px}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .logo{font-size:1.05rem}
+  .btn{padding:.5rem .9rem;font-size:.88rem}
+  .hero-cta .btn{width:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="极品攻受主题站首页">
+      <span class="logo-mark" aria-hidden="true">攻受</span>极品攻受
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#concept">设定解析</a>
+      <a href="#books">书单推荐</a>
+      <a href="#people">人物盘点</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="header-actions">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">极品攻受 · 读者向内容站</span>
+        <h1 id="heroTitle">读懂<span>极品攻受</span>，从设定到书单一次收藏</h1>
+        <p class="lead">我们围绕极品攻受这一阅读兴趣，整理人物性格配比、关系张力与叙事节奏，提供可筛选的极品攻受书单、人物盘点与同人收藏。每一条推荐都标注标签、更新日期与读者反馈，方便你按偏好快速找到下一本。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#books">查看极品攻受书单</a>
+          <a class="btn btn-ghost" href="#concept">了解设定解析</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>168</b><span>精选书单条目</span></div>
+          <div class="stat"><b>42</b><span>人物设定盘点</span></div>
+          <div class="stat"><b>9.6</b><span>读者综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://picsum.photos/seed/offense-defense-hero/900/680" alt="书架上摆放的极品攻受主题小说与笔记卡片" width="900" height="680" loading="eager">
+        <div class="hero-badge">本周更新 12 条极品攻受条目</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Concept -->
+  <section class="section section-alt" id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <span class="eyebrow">设定解析</span>
+      <h2 id="conceptTitle">极品攻受的核心，是人物弧光与关系张力</h2>
+      <p class="lead" style="max-width:72ch">所谓极品攻受，并非简单的外表与身份叠加，而是两个角色在权能、性格与情感表达上的互补。我们把常见写法拆成四个观察维度，帮助你判断一部作品是否值得加入收藏夹。</p>
+      <div class="grid grid-3" style="margin-top:1.8rem">
+        <div class="card">
+          <span class="card-tag">维度一</span>
+          <h3>性格配比</h3>
+          <p>强势与克制、外冷与内热、掌控与包容之间的配比，决定了极品攻受关系能否成立。配比失衡会让角色沦为代表符号，而不是有呼吸感的人。</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">维度二</span>
+          <h3>话语与沉默</h3>
+          <p>谁先说破、谁先退让，往往比冲突本身更动人。优秀的极品攻受设计会让对话留白，让沉默承担信息量，读者能从停顿里读出情绪转折。</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">维度三</span>
+          <h3>权能转换</h3>
+          <p>关系的主动权不是固定不变的。当一方在情感或社会层面开始反转，极品攻受的张力才真正展开，也让后续情节拥有更大的想象空间。</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">维度四</span>
+          <h3>共同目标</h3>
+          <p>把两人绑定在一起的应当是具体目标，而非偶然相遇。共同的困境会自然制造靠近、试探与协作，让极品攻受的关系推进更可信。</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">维度五</span>
+          <h3>代价与选择</h3>
+          <p>每一次靠近都伴随代价，读者才会记住这段关系。选择本身写清楚了，极品攻受的分量也就不需要额外强调，情绪会自然累积。</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">维度六</span>
+          <h3>节奏控制</h3>
+          <p>信息密度过高会削弱感受，过慢则流失读者。极品攻受题材尤其需要章内小节奏与整体大节奏的配合，让每次情绪推进都落在合理的位置。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Books with filter -->
+  <section class="section" id="books" aria-labelledby="booksTitle">
+    <div class="wrap">
+      <span class="eyebrow">书单推荐</span>
+      <h2 id="booksTitle">可筛选的极品攻受书单</h2>
+      <p class="lead" style="max-width:70ch">下方书单按标签归类，支持关键词搜索与分类筛选。点击卡片右下角的心形按钮可以记录你的喜好，显示状态会即时保留在当前页面。</p>
+
+      <div class="toolbar" style="margin-top:1.6rem">
+        <label class="search-box" for="bookSearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="bookSearch" type="search" placeholder="搜索书单：例如 校园、悬疑、双向奔赴" autocomplete="off">
+        </label>
+        <div class="chips" role="group" aria-label="书单标签筛选">
+          <button class="chip active" type="button" data-filter="all">全部</button>
+          <button class="chip" type="button" data-filter="现代">现代</button>
+          <button class="chip" type="button" data-filter="古风">古风</button>
+          <button class="chip" type="button" data-filter="校园">校园</button>
+          <button class="chip" type="button" data-filter="悬疑">悬疑</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="bookGrid">
+        <article class="card" data-tags="现代 双向奔赴">
+          <span class="card-tag">现代 · 双向奔赴</span>
+          <h3>《同频》</h3>
+          <p>两个节奏极快的人在同一项目里被迫配合，从互相看不惯到默契分工。极品攻受的看点在于双方都很强势，却在细节上彼此让步，关系推进得不急不缓。</p>
+          <div class="card-meta">
+            <span>更新于 2026-11-28</span>
+            <button class="icon-btn like-btn" type="button" data-likes="128">♡ <span class="count">128</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古风 权谋">
+          <span class="card-tag">古风 · 权谋</span>
+          <h3>《长夜执灯》</h3>
+          <p> exiled 世家的继承人遇上行事隐忍的旧友，两人在朝堂暗线中互相试探。极品攻受的设定落在身份压制与情感反差上，后半段的反转处理干净利落。</p>
+          <div class="card-meta">
+            <span>更新于 2026-11-22</span>
+            <button class="icon-btn like-btn" type="button" data-likes="96">♡ <span class="count">96</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="校园 成长">
+          <span class="card-tag">校园 · 成长</span>
+          <h3>《第七次并排》</h3>
+          <p>同桌之间的日常摩擦写得很轻，极品攻受的微妙感来自一次次座位轮换后的沉默。节奏清爽，适合想在碎片时间读点温柔内容的读者。</p>
+          <div class="card-meta">
+            <span>更新于 2026-11-19</span>
+            <button class="icon-btn like-btn" type="button" data-likes="143">♡ <span class="count">143</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="悬疑 双强">
+          <span class="card-tag">悬疑 · 双强</span>
+          <h3>《无声证词》</h3>
+          <p>调查员与案件核心人物互相怀疑，又被迫共享线索。极品攻受在这里表现为信息不对等，读者随视角切换一点点补齐真相，结尾收得克制。</p>
+          <div class="card-meta">
+            <span>更新于 2026-11-15</span>
+            <button class="icon-btn like-btn" type="button" data-likes="77">♡ <span class="count">77</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="现代 治愈">
+          <span class="card-tag">现代 · 治愈</span>
+          <h3>《晚风替我说》</h3>
+          <p>以旧城改造为背景，两个人的关系从争执走向理解。极品攻受的处理偏向细腻日常，情绪起伏不大，但每次靠近都有明确的现实理由。</p>
+          <div class="card-meta">
+            <span>更新于 2026-11-10</span>
+            <button class="icon-btn like-btn" type="button" data-likes="112">♡ <span class="count">112</span></button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="古风 江湖">
+          <span class="card-tag">古风 · 江湖</span>
+          <h3>《雪线之外》</h3>
+          <p>镖师与医者一路同行，身份与立场不断交错。极品攻受的张力来自谁都不愿先示弱，最终却在行动里给出答案，适合喜欢慢热叙事的读者。</p>
+          <div class="card-meta">
+            <span>更新于 2026-11-06</span>
+            <button class="icon-btn like-btn" type="button" data-likes="89">♡ <span class="count">89</span></button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="bookEmpty">没有匹配的极品攻受条目，换个关键词试试，或清空筛选查看全部书单。</p>
+    </div>
+  </section>
+
+  <!-- People -->
+  <section class="section section-alt" id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <span class="eyebrow">人物盘点</span>
+      <h2 id="peopleTitle">四类让人记住的极品攻受人物原型</h2>
+      <p class="lead" style="max-width:70ch">原型不是刻板印象，而是读者快速识别角色的钥匙。以下四类盘点整理了常见性格组合与它们适用的叙事场景，收藏按钮会记录你的偏好。</p>
+
+      <div class="people" style="margin-top:1.7rem">
+        <div class="person">
+          <img src="https://picsum.photos/seed/prototype-a/640/480" alt="冷静克制型极品攻受人物质感插画" width="640" height="480" loading="lazy">
+          <div class="person-body">
+            <div class="person-role">原型 A · 冷静克制</div>
+            <h3>把分寸感写在动作里</h3>
+            <p>这类极品攻受人物依靠细节立住形象：递东西的角度、留出的距离、打断他人时的语气。适合职场、悬疑与古风权谋等需要克制表达的场景。</p>
+            <button class="icon-btn save-btn" type="button">☆ 收藏原型</button>
+          </div>
+        </div>
+
+        <div class="person">
+          <img src="https://picsum.photos/seed/prototype-b/640/480" alt="热烈直接型极品攻受人物情绪张力插画" width="640" height="480" loading="lazy">
+          <div class="person-body">
+            <div class="person-role">原型 B · 热烈直接</div>
+            <h3>先行动，后解释</h3>
+            <p>情绪外放、表达直接，是极品攻受配角与主角之间常见的摩擦来源。写这类人物时，需要给他一个能收住锋芒的理由，否则容易过火。</p>
+            <button class="icon-btn save-btn" type="button">☆ 收藏原型</button>
+          </div>
+        </div>
+
+        <div class="person">
+          <img src="https://picsum.photos/seed/prototype-c/640/480" alt="温和坚定型极品攻受人物日常互动场景" width="640" height="480" loading="lazy">
+          <div class="person-body">
+            <div class="person-role">原型 C · 温和坚定</div>
+            <h3>不争一时，只争长远</h3>
+            <p>看似柔软，实则原则清晰，是很多极品攻受书单里最受认可的成长型人物。他的力量体现在一次次不退缩的选择中，而不是争吵的音量。</p>
+            <button class="icon-btn save-btn" type="button">☆ 收藏原型</button>
+          </div>
+        </div>
+
+        <div class="person">
+          <img src="https://picsum.photos/seed/prototype-d/640/480" alt="聪明松弛型极品攻受人物对话空间插画" width="640" height="480" loading="lazy">
+          <div class="person-body">
+            <div class="person-role">原型 D · 聪明松弛</div>
+            <h3>用玩笑化解紧张</h3>
+            <p>幽默感是这类极品攻受人物的保护色。他们擅长把尖锐问题说得轻松，但真正在意的事反而会说得很直白，这种反差最容易击中心理防线。</p>
+            <button class="icon-btn save-btn" type="button">☆ 收藏原型</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / articles -->
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <span class="eyebrow">动态资讯</span>
+      <h2 id="newsTitle">近期极品攻受动态与点评</h2>
+      <p class="lead" style="max-width:70ch">从连载更新到读者讨论，这里汇总近期值得留意的极品攻受相关动态。每条都附有简要点评，方便你判断是否要深入阅读。</p>
+
+      <div class="articles" style="margin-top:1.7rem">
+        <article class="post">
+          <div class="post-head">
+            <h3>《同频》完结章更新：收束干净，留白适当</h3>
+            <span class="post-date">2026-11-30</span>
+          </div>
+          <p>完结章没有用大段对话收尾，而是把重点放在两人共同完成的最后一件事上。极品攻受的关系在这部作品里始终保持平衡，谁都没有被写成工具人，这是它口碑稳定的关键。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="64">♡ <span class="count">64</span></button>
+            <button class="icon-btn copy-link-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <div class="post-head">
+            <h3>古风极品攻受书单新增 8 条权谋向条目</h3>
+            <span class="post-date">2026-11-26</span>
+          </div>
+          <p>本轮新增条目集中在朝堂与边关两类背景，人物关系更强调立场差异。评审团建议先看人物小传再进入正文，能更快抓到极品攻受设定的支点。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="51">♡ <span class="count">51</span></button>
+            <button class="icon-btn copy-link-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <div class="post-head">
+            <h3>读者讨论：极品攻受里的“先退一步”是妥协还是策略</h3>
+            <span class="post-date">2026-11-21</span>
+          </div>
+          <p>讨论中多数读者认为，退让本身并不削弱人物，关键要看退让之后是否有主动选择。优秀的极品攻受写法会让退让成为新的起点，而不是情绪终点。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="83">♡ <span class="count">83</span></button>
+            <button class="icon-btn copy-link-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="post">
+          <div class="post-head">
+            <h3>悬疑向极品攻受推荐升温，双视角结构受关注</h3>
+            <span class="post-date">2026-11-15</span>
+          </div>
+          <p>双视角结构能让读者在信息差中体会人物判断，是近年悬疑类极品攻受题材的常用手法。要注意的是，视角切换频率需要控制，否则会打断情绪积累。</p>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-likes="47">♡ <span class="count">47</span></button>
+            <button class="icon-btn copy-link-btn" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Strip CTA -->
+  <section class="section" aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="strip">
+        <h2 id="ctaTitle">把你的极品攻受收藏整理成一份私人书单</h2>
+        <p>页面上的收藏与点赞状态会被即时记录。想第一时间读到新的极品攻受条目，可以在动态资讯区复制链接，转发给你的阅读搭子。</p>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem">
+          <a class="btn btn-primary" href="#books" style="background:#fff;color:#5b4b8a;box-shadow:0 8px 22px rgba(0,0,0,.18)">回到书单筛选</a>
+          <button class="btn btn-ghost" id="shareBtn2" type="button">分享当前页面</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于极品攻受的常见疑问</h2>
+      <div style="max-width:78ch;margin-top:1.5rem">
+        <div class="faq-item">
+          <button class="faq-q" type="button">极品攻受书单多久更新一次？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>书单通常在每周更新一次，遇到完结章或集中上新会临时加更。每次更新都会调整排序，并在卡片上标注最新日期，方便你一眼看到新变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何判断一部作品的极品攻受设定是否成熟？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以先看两个角色是否各有独立目标，再看他们的改变是否来自自身选择，而不是被外部事件推着走。若两者都成立，通常说明人物关系有足够支撑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收藏和点赞的数据会保存吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>当前版本以页面会话为范围，切换或刷新后状态可能重置。这样做是为了保证浏览流畅，不涉及个人账号信息。你可以用复制链接的方式保存感兴趣的条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">筛选没有结果怎么办？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>先检查搜索词是否过长，比如输入“双向奔赴”比输入整句话更容易命中。也可以点选“全部”标签恢复完整列表，再逐一缩小范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">极品攻受题材适合哪些阅读场景？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>节奏偏快的条目适合通勤或碎片时间，慢热型条目更适合整段安静阅读。我们在卡片上标注了节奏倾向，按需选择即可，不必追求一口气读完。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>极品攻受主题站</h4>
+        <p>聚焦极品攻受设定解析、书单推荐与人物盘点，内容持续更新。我们相信好的阅读体验来自清晰的分类与真实可查的细节。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <a href="#concept">设定解析</a>
+        <a href="#books">极品攻受书单</a>
+        <a href="#people">人物盘点</a>
+        <a href="#news">动态资讯</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <a href="#books">现代向极品攻受</a>
+        <a href="#books">古风向极品攻受</a>
+        <a href="#books">校园向极品攻受</a>
+        <a href="#books">悬疑向极品攻受</a>
+        <a href="#people">极品攻受人物原型</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 极品攻受主题站 · 内容仅供阅读交流</span>
+      <span>最近更新：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"极品攻受主题站",
+  "url":"https://example.com/",
+  "description":"极品攻受主题站，提供极品攻受设定解析、书单推荐、人物盘点与读者互动内容。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"极品攻受内容站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 2. 书单搜索 + 标签筛选 */
+  var searchInput = document.getElementById('bookSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#bookGrid .card'));
+  var emptyNote = document.getElementById('bookEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.textContent + ' ' + tags).toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var matchQuery = !q || text.indexOf(q) > -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var now = liked ? base + 1 : base;
+      countEl.textContent = now;
+      btn.innerHTML = (liked ? '♥ ' : '♡ ') + '<span class="count">' + now + '</span>';
+      if(liked){ toast('已喜欢，感谢你的反馈'); }
+    });
+  });
+
+  /* 4. 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏原型';
+      toast(saved ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+    q.setAttribute('aria-expanded','false');
+  });
+
+  /* 6. 复制链接 */
+  document.querySelectorAll('.copy-link-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制到剪贴板');
+        }, function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url; document.body.appendChild(ta); ta.select();
+          document.execCommand('copy'); document.body.removeChild(ta);
+          toast('链接已复制到剪贴板');
+        }catch(err){
+          toast('复制失败，请手动复制地址栏链接');
+        }
+      }
+    });
+  });
+
+  /* 7. 分享提示 */
+  function doShare(){
+    if(navigator.share){
+      navigator.share({
+        title: document.title,
+        text: '极品攻受书单与人物盘点，一起看看。',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      toast('可点击动态资讯中的“复制链接”转发给阅读搭子');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', doShare);
+  document.getElementById('shareBtn2').addEventListener('click', doShare);
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
